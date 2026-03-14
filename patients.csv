@@ -1,0 +1,101 @@
+patient_id,first_name,last_name,date_of_birth,gender,city,state,plan_type,member_id
+P0001,Gregory,Mitchell,1975-04-08,M,Houston,TX,Medicare Part D,MEM671858
+P0002,Sandra,Allen,1994-01-01,M,Cincinnati,OH,Medicaid,MEM731262
+P0003,Laura,Nguyen,1965-12-21,F,Davenport,IA,Medicaid,MEM391704
+P0004,Maria,Perez,1994-06-09,M,Des Moines,IA,Medicaid,MEM207175
+P0005,Dorothy,Williams,1952-06-28,F,Cleveland,OH,Medicare Advantage,MEM865179
+P0006,George,Torres,1955-07-03,F,Tacoma,WA,Medicare Advantage,MEM301629
+P0007,Timothy,Moore,1969-05-03,M,Columbus,OH,Medicare Part D,MEM575435
+P0008,Nicole,Green,1987-06-07,F,Charlotte,NC,Medicare Part D,MEM279451
+P0009,Samantha,Hall,1971-03-15,F,Knoxville,TN,Commercial PPO,MEM684004
+P0010,Stephanie,Moore,1981-01-08,M,Peoria,IL,Commercial PPO,MEM169403
+P0011,Samuel,Robinson,1980-04-21,F,Sacramento,CA,Commercial HMO,MEM249811
+P0012,Jason,Nguyen,1971-12-18,F,Philadelphia,PA,Medicare Advantage,MEM518801
+P0013,Joseph,Martinez,1957-09-16,M,Charlotte,NC,Medicare Part D,MEM757924
+P0014,Scott,Robinson,1994-10-03,F,Albany,NY,Commercial HMO,MEM654816
+P0015,Dennis,Moore,1941-11-24,M,Harrisburg,PA,Medicare Advantage,MEM905934
+P0016,Patrick,Campbell,1977-07-06,F,Atlanta,GA,Medicare Part D,MEM376183
+P0017,Nicole,Gonzalez,2004-02-28,F,Boston,MA,Medicare Advantage,MEM260263
+P0018,Joseph,White,1940-10-11,F,Charlotte,NC,Medicare Part D,MEM972064
+P0019,Janet,Young,1947-04-19,M,Detroit,MI,Medicare Part D,MEM955662
+P0020,Lisa,Taylor,1956-03-22,F,Cincinnati,OH,Medicare Advantage,MEM653306
+P0021,Stephanie,Nelson,1967-09-25,M,St. Louis,MO,Commercial PPO,MEM781446
+P0022,Carol,Johnson,1997-02-08,M,Raleigh,NC,Medicare Part D,MEM716886
+P0023,David,Williams,1968-01-03,M,Nashville,TN,Medicaid,MEM446479
+P0024,Anna,Rodriguez,1970-05-22,F,Cincinnati,OH,Medicaid,MEM858490
+P0025,Matthew,Miller,2000-04-26,F,Evansville,IN,Commercial HMO,MEM201639
+P0026,Linda,Sanchez,1994-07-15,M,Norfolk,VA,Medicare Part D,MEM863587
+P0027,Jason,Lopez,1971-04-07,F,Atlanta,GA,Medicaid,MEM392075
+P0028,Katherine,Wright,1949-08-26,M,Seattle,WA,Medicare Part D,MEM976638
+P0029,Margaret,Sanchez,1970-03-14,F,Des Moines,IA,Commercial HMO,MEM161483
+P0030,Jason,Hall,1940-07-09,F,Buffalo,NY,Commercial PPO,MEM865990
+P0031,Linda,Nguyen,2002-03-07,F,Knoxville,TN,Medicaid,MEM871476
+P0032,Shirley,Hernandez,1980-01-02,F,Nashville,TN,Medicare Advantage,MEM159642
+P0033,Stephanie,Davis,1963-02-20,M,Boston,MA,Medicaid,MEM697347
+P0034,Larry,King,1945-10-03,F,Peoria,IL,Medicare Advantage,MEM431737
+P0035,Christine,Adams,1980-04-09,F,Philadelphia,PA,Medicaid,MEM414569
+P0036,Jonathan,Wilson,1949-01-15,M,Spokane,WA,Medicare Part D,MEM630458
+P0037,Charles,Lewis,1984-02-08,F,Philadelphia,PA,Commercial PPO,MEM974244
+P0038,Joshua,Nelson,1978-10-26,M,Knoxville,TN,Medicare Advantage,MEM208618
+P0039,Paul,Hill,1954-02-24,M,Orlando,FL,Commercial PPO,MEM320861
+P0040,Barbara,Green,1973-09-16,F,Atlanta,GA,Medicare Part D,MEM544151
+P0041,Charles,Mitchell,1940-06-25,M,Philadelphia,PA,Commercial PPO,MEM563298
+P0042,Frank,Martinez,1994-09-01,M,Knoxville,TN,Medicare Part D,MEM672092
+P0043,George,Williams,1958-07-05,M,Tulsa,OK,Commercial PPO,MEM475190
+P0044,Edward,Flores,1971-11-04,F,Sacramento,CA,Medicare Advantage,MEM885884
+P0045,Jack,Perez,1960-03-14,M,Miami,FL,Medicaid,MEM920391
+P0046,John,Walker,1971-05-06,M,Arlington,VA,Commercial HMO,MEM333238
+P0047,Patricia,Nelson,1984-05-27,M,San Diego,CA,Medicaid,MEM302511
+P0048,Samuel,Allen,1975-02-25,F,Jersey City,NJ,Commercial PPO,MEM519093
+P0049,Dorothy,Williams,1943-02-09,M,Memphis,TN,Medicare Advantage,MEM213668
+P0050,Nicole,Allen,1984-12-26,F,St. Louis,MO,Commercial HMO,MEM221263
+P0051,Eric,Wright,1964-05-02,F,Trenton,NJ,Medicare Part D,MEM820221
+P0052,Kenneth,Nelson,1995-02-22,F,San Diego,CA,Medicare Advantage,MEM989208
+P0053,Stephanie,Hall,1978-09-10,F,Austin,TX,Commercial PPO,MEM410016
+P0054,Brandon,Torres,1964-07-22,F,Nashville,TN,Medicaid,MEM415568
+P0055,Justin,Hill,1940-05-10,M,Trenton,NJ,Commercial HMO,MEM786508
+P0056,Jacob,Mitchell,1996-08-22,M,Savannah,GA,Medicare Advantage,MEM277934
+P0057,Dennis,Thomas,2005-11-21,F,Cleveland,OH,Medicare Part D,MEM805477
+P0058,Jacob,Flores,1965-03-01,M,Detroit,MI,Medicaid,MEM991014
+P0059,Amy,Sanchez,1993-11-19,M,Cleveland,OH,Commercial HMO,MEM355836
+P0060,Daniel,Hall,1940-02-25,F,Tampa,FL,Medicaid,MEM643118
+P0061,Christine,King,1971-02-15,M,Seattle,WA,Commercial HMO,MEM686075
+P0062,Laura,Hernandez,1996-10-27,F,St. Louis,MO,Medicare Advantage,MEM879779
+P0063,Gary,Green,1973-04-27,F,Tucson,AZ,Medicare Advantage,MEM350867
+P0064,Kevin,Lee,1949-12-10,M,Pittsburgh,PA,Commercial PPO,MEM666390
+P0065,David,Clark,1959-04-13,M,Columbus,OH,Medicaid,MEM527398
+P0066,Deborah,Roberts,1999-07-02,M,Augusta,GA,Commercial HMO,MEM712451
+P0067,Dennis,Harris,1988-08-01,F,Davenport,IA,Commercial PPO,MEM994905
+P0068,Gary,Johnson,1968-08-08,F,Arlington,VA,Commercial HMO,MEM507746
+P0069,Helen,Wright,1991-12-06,F,Augusta,GA,Medicaid,MEM128276
+P0070,Cynthia,Lopez,1943-02-21,F,Trenton,NJ,Medicaid,MEM152727
+P0071,Maria,Harris,1981-04-15,F,Pittsburgh,PA,Commercial PPO,MEM391773
+P0072,Mark,Adams,1950-08-01,M,Norfolk,VA,Commercial PPO,MEM171951
+P0073,Karen,Thomas,1971-04-27,M,Oklahoma City,OK,Medicare Advantage,MEM232352
+P0074,Jerry,White,1954-10-07,F,Mesa,AZ,Commercial PPO,MEM275939
+P0075,Patricia,Martin,1954-03-10,M,Springfield,MO,Medicare Advantage,MEM703766
+P0076,Rachel,Roberts,1965-02-19,M,Jersey City,NJ,Medicare Part D,MEM416232
+P0077,David,Allen,1945-06-18,F,Kansas City,MO,Commercial PPO,MEM778998
+P0078,Samantha,Robinson,1993-08-04,F,Atlanta,GA,Commercial PPO,MEM841666
+P0079,Jonathan,Roberts,1962-12-17,F,Orlando,FL,Medicare Advantage,MEM606983
+P0080,Kimberly,Lewis,1974-06-28,M,Spokane,WA,Medicare Part D,MEM355709
+P0081,Nancy,Young,1988-06-01,F,Tacoma,WA,Commercial PPO,MEM322423
+P0082,Mary,King,1983-05-20,F,Raleigh,NC,Medicare Advantage,MEM300337
+P0083,Samuel,Rivera,1992-08-18,M,Columbus,OH,Commercial HMO,MEM614663
+P0084,Donna,Nelson,1951-05-08,F,Seattle,WA,Medicaid,MEM709805
+P0085,Rachel,Robinson,1984-07-24,F,Raleigh,NC,Commercial PPO,MEM384076
+P0086,Jessica,Mitchell,1969-02-24,M,Grand Rapids,MI,Commercial PPO,MEM661894
+P0087,Maria,King,1967-12-16,F,New York,NY,Medicare Advantage,MEM725780
+P0088,Joshua,Smith,1964-05-08,F,Detroit,MI,Medicaid,MEM842411
+P0089,Samantha,Carter,1975-01-02,F,Nashville,TN,Medicaid,MEM614723
+P0090,Nancy,Brown,1976-08-16,F,Houston,TX,Commercial PPO,MEM364742
+P0091,Benjamin,Baker,1948-07-16,M,Phoenix,AZ,Medicare Advantage,MEM156213
+P0092,Maria,Clark,1978-02-08,M,Miami,FL,Medicare Advantage,MEM735770
+P0093,Joshua,Nguyen,1968-09-13,F,Springfield,MO,Commercial HMO,MEM549660
+P0094,Benjamin,Wilson,1947-10-24,M,Lansing,MI,Medicaid,MEM377501
+P0095,James,Clark,1970-03-18,M,Columbus,OH,Medicaid,MEM572387
+P0096,Rachel,Robinson,1977-01-08,F,St. Louis,MO,Commercial PPO,MEM174637
+P0097,Andrew,Martinez,1965-07-04,M,Springfield,IL,Medicaid,MEM174878
+P0098,Jessica,Robinson,1979-10-24,F,Oklahoma City,OK,Commercial HMO,MEM822131
+P0099,William,Hill,1991-05-17,F,Lansing,MI,Commercial HMO,MEM141797
+P0100,Sandra,Baker,1981-10-09,M,Arlington,VA,Medicare Part D,MEM976566

@@ -1,0 +1,51 @@
+drug_id,drug_name,drug_class,therapeutic_category,formulary_tier,cost_30_day,cost_per_unit,prior_auth_required,quantity_limit,generic_available
+D001,Lisinopril,ACE Inhibitor,Cardiovascular,1,12.5,0.5,No,,Yes
+D002,Metformin,Biguanide,Diabetes,1,8.0,0.3,Yes,,Yes
+D003,Amlodipine,Calcium Channel Blocker,Cardiovascular,1,15.0,0.45,No,60,Yes
+D004,Atorvastatin,Statin,Cardiovascular,1,18.0,0.55,No,30,Yes
+D005,Omeprazole,Proton Pump Inhibitor,Gastrointestinal,1,22.0,0.4,No,90,Yes
+D006,Levothyroxine,Thyroid Hormone,Endocrine,1,14.0,0.35,Yes,,Yes
+D007,Metoprolol,Beta Blocker,Cardiovascular,1,11.0,0.42,No,,Yes
+D008,Losartan,ARB,Cardiovascular,1,16.0,0.48,No,60,Yes
+D009,Gabapentin,Anticonvulsant,Neurological,2,35.0,1.1,No,60,Yes
+D010,Hydrochlorothiazide,Diuretic,Cardiovascular,1,9.0,0.28,No,90,Yes
+D011,Sertraline,SSRI,Mental Health,2,28.0,0.85,No,,Yes
+D012,Amoxicillin,Antibiotic,Infectious Disease,1,12.0,0.38,No,90,Yes
+D013,Albuterol,Bronchodilator,Respiratory,2,45.0,3.5,Yes,,Yes
+D014,Prednisone,Corticosteroid,Anti-inflammatory,1,8.5,0.25,Yes,,Yes
+D015,Tramadol,Opioid Analgesic,Pain,2,32.0,0.95,Yes,30,Yes
+D016,Clopidogrel,Antiplatelet,Cardiovascular,2,38.0,1.2,No,60,Yes
+D017,Montelukast,Leukotriene Inhibitor,Respiratory,2,42.0,1.35,No,90,Yes
+D018,Escitalopram,SSRI,Mental Health,2,30.0,0.9,Yes,30,Yes
+D019,Rosuvastatin,Statin,Cardiovascular,2,48.0,1.5,No,30,Yes
+D020,Pantoprazole,Proton Pump Inhibitor,Gastrointestinal,2,36.0,1.15,Yes,30,Yes
+D021,Duloxetine,SNRI,Mental Health,2,55.0,1.75,No,90,Yes
+D022,Tamsulosin,Alpha Blocker,Urology,2,40.0,1.28,Yes,30,Yes
+D023,Meloxicam,NSAID,Pain,1,18.0,0.55,No,30,Yes
+D024,Fluticasone,Corticosteroid,Respiratory,2,65.0,4.25,No,90,Yes
+D025,Trazodone,Antidepressant,Mental Health,2,25.0,0.78,No,60,Yes
+D026,Insulin Glargine,Insulin,Diabetes,3,285.0,9.5,Yes,,Yes
+D027,Eliquis,Anticoagulant,Cardiovascular,3,520.0,17.3,Yes,60,Yes
+D028,Humira,TNF Inhibitor,Autoimmune,4,5800.0,193.0,Yes,30,No
+D029,Ozempic,GLP-1 Agonist,Diabetes,3,850.0,28.3,Yes,60,No
+D030,Xarelto,Anticoagulant,Cardiovascular,3,480.0,16.0,Yes,60,Yes
+D031,Jardiance,SGLT2 Inhibitor,Diabetes,3,550.0,18.3,Yes,,No
+D032,Entresto,ARNI,Cardiovascular,3,620.0,20.6,Yes,,No
+D033,Trulicity,GLP-1 Agonist,Diabetes,3,780.0,26.0,Yes,30,No
+D034,Keytruda,PD-1 Inhibitor,Oncology,4,12500.0,416.0,Yes,90,Yes
+D035,Revlimid,Immunomodulator,Oncology,4,18000.0,600.0,Yes,30,No
+D036,Stelara,IL Inhibitor,Autoimmune,4,13000.0,433.0,Yes,90,No
+D037,Enbrel,TNF Inhibitor,Autoimmune,4,5500.0,183.0,Yes,,No
+D038,Biktarvy,Antiretroviral,HIV,3,3200.0,106.0,Yes,,No
+D039,Dupixent,IL-4 Inhibitor,Autoimmune,4,3700.0,123.0,Yes,60,No
+D040,Rinvoq,JAK Inhibitor,Autoimmune,4,5200.0,173.0,Yes,,Yes
+D041,Vyvanse,Stimulant,ADHD,2,380.0,12.6,No,90,Yes
+D042,Adderall XR,Stimulant,ADHD,2,320.0,10.6,No,90,Yes
+D043,Concerta,Stimulant,ADHD,2,350.0,11.6,No,,Yes
+D044,Strattera,Non-Stimulant,ADHD,2,400.0,13.3,No,30,Yes
+D045,Wellbutrin XL,Antidepressant,Mental Health,2,85.0,2.8,Yes,,Yes
+D046,Suboxone,Opioid Partial Agonist,Addiction,3,450.0,15.0,Yes,90,Yes
+D047,Naltrexone,Opioid Antagonist,Addiction,2,95.0,3.15,No,90,Yes
+D048,Chantix,Nicotine Receptor Agonist,Addiction,2,280.0,9.3,No,60,Yes
+D049,Latuda,Atypical Antipsychotic,Mental Health,3,1400.0,46.6,Yes,90,Yes
+D050,Abilify,Atypical Antipsychotic,Mental Health,2,65.0,2.15,No,30,Yes

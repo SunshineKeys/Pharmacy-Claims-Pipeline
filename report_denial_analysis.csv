@@ -1,0 +1,29 @@
+drug_name,total_claims,denied_claims,total_cost,denial_rate_pct
+Naltrexone,10,4,1512.0,40.0
+Tramadol,11,4,798.0,36.36
+Prednisone,6,2,90.0,33.33
+Amoxicillin,10,3,262.2,30.0
+Hydrochlorothiazide,7,2,126.0,28.57
+Sertraline,8,2,484.5,25.0
+Jardiance,13,3,11529.0,23.08
+Strattera,10,2,6783.0,20.0
+Duloxetine,5,1,630.0,20.0
+Atorvastatin,10,2,330.0,20.0
+Metformin,11,2,216.0,18.18
+Adderall XR,13,2,7632.0,15.38
+Montelukast,14,2,1215.0,14.29
+Insulin Glargine,7,1,3990.0,14.29
+Pantoprazole,15,2,1000.5,13.33
+Albuterol,8,1,1890.0,12.5
+Latuda,8,1,19572.0,12.5
+Wellbutrin XL,9,1,1512.0,11.11
+Lisinopril,9,1,315.0,11.11
+Ozempic,10,1,19527.0,10.0
+Trulicity,10,1,16380.0,10.0
+Meloxicam,12,1,346.5,8.33
+Gabapentin,12,1,891.0,8.33
+Fluticasone,13,1,3187.5,7.69
+Losartan,14,1,432.0,7.14
+Clopidogrel,15,1,1296.0,6.67
+Stelara,16,1,454650.0,6.25
+Rinvoq,16,1,181650.0,6.25

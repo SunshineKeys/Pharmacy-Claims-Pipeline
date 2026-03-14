@@ -1,0 +1,16 @@
+plan_type,cost_category,total_cost
+Commercial HMO,High,277554.0
+Commercial HMO,Low,576.0
+Commercial HMO,Medium,5382.6
+Commercial PPO,High,347220.0
+Commercial PPO,Low,985.2
+Commercial PPO,Medium,7719.0
+Medicaid,High,282492.0
+Medicaid,Low,1150.8
+Medicaid,Medium,7345.2
+Medicare Advantage,High,402501.0
+Medicare Advantage,Low,694.2
+Medicare Advantage,Medium,5429.7
+Medicare Part D,High,301197.0
+Medicare Part D,Low,611.4
+Medicare Part D,Medium,5056.5

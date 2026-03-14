@@ -1,0 +1,21 @@
+first_name,last_name,plan_type,total_cost,claim_count,high_risk_claims
+Karen,Thomas,Medicare Advantage,105869.4,7,4
+Dorothy,Williams,Medicare Advantage,80829.3,12,6
+Jessica,Mitchell,Commercial PPO,79438.8,8,4
+Patricia,Martin,Medicare Advantage,67620.0,7,3
+Linda,Sanchez,Medicare Part D,64525.5,4,2
+Eric,Wright,Medicare Part D,57928.2,10,4
+Justin,Hill,Commercial HMO,46980.0,6,3
+Katherine,Wright,Medicare Part D,46350.0,2,2
+Stephanie,Nelson,Commercial PPO,45618.0,6,2
+Amy,Sanchez,Commercial HMO,44436.0,6,3
+Jessica,Robinson,Commercial HMO,44074.5,3,2
+Stephanie,Hall,Commercial PPO,41508.0,6,3
+David,Williams,Medicaid,40110.0,6,4
+Carol,Johnson,Medicare Part D,39821.7,7,2
+Deborah,Roberts,Commercial HMO,39210.0,3,1
+Samuel,Robinson,Commercial HMO,34326.3,11,3
+Maria,Perez,Medicaid,34181.4,4,2
+Laura,Hernandez,Medicare Advantage,30174.0,4,2
+Kimberly,Lewis,Medicare Part D,28395.0,4,2
+Patricia,Nelson,Medicaid,28021.5,5,2

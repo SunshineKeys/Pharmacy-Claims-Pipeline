@@ -1,0 +1,21 @@
+claim_id,fill_date,drug_name,ingredient_cost,claim_status,denial_reason,cost_category,first_name,last_name,plan_type,pharmacy_name,pharmacy_type,network_status
+CLM00002,2025-06-17,Revlimid,54000.0,Paid,N/A,High,Linda,Sanchez,Medicare Part D,Kroger Pharmacy,Specialty,Out-of-Network
+CLM00165,2025-09-28,Revlimid,54000.0,Reversed,N/A,High,Patricia,Martin,Medicare Advantage,Albertsons Pharmacy,Retail,In-Network
+CLM00186,2025-05-20,Revlimid,54000.0,Paid,N/A,High,Karen,Thomas,Medicare Advantage,Safeway Pharmacy,Retail,In-Network
+CLM00054,2025-12-20,Stelara,38970.0,Reversed,N/A,High,Katherine,Wright,Medicare Part D,Kroger Pharmacy,Specialty,Out-of-Network
+CLM00146,2025-08-02,Stelara,38970.0,Paid,N/A,High,Dorothy,Williams,Medicare Advantage,Albertsons Pharmacy,Retail,In-Network
+CLM00270,2025-11-20,Stelara,38970.0,Paid,N/A,High,Deborah,Roberts,Commercial HMO,Safeway Pharmacy,Retail,In-Network
+CLM00291,2025-08-07,Stelara,38970.0,Paid,N/A,High,Stephanie,Nelson,Commercial PPO,CVS Pharmacy,Retail,Out-of-Network
+CLM00016,2025-05-15,Keytruda,37440.0,Pending,N/A,High,Dorothy,Williams,Medicare Advantage,Harmons Pharmacy,Independent,Out-of-Network
+CLM00057,2025-06-03,Keytruda,37440.0,Paid,N/A,High,Jessica,Mitchell,Commercial PPO,Rite Aid,Retail,In-Network
+CLM00109,2025-08-05,Keytruda,37440.0,Paid,N/A,High,Amy,Sanchez,Commercial HMO,Medicine Shoppe,Independent,Out-of-Network
+CLM00118,2025-08-04,Keytruda,37440.0,Paid,N/A,High,Carol,Johnson,Medicare Part D,Target Pharmacy,Retail,In-Network
+CLM00298,2025-09-23,Keytruda,37440.0,Pending,N/A,High,Jessica,Mitchell,Commercial PPO,Target Pharmacy,Retail,In-Network
+CLM00377,2025-09-01,Keytruda,37440.0,Paid,N/A,High,Stephanie,Hall,Commercial PPO,Safeway Pharmacy,Retail,In-Network
+CLM00038,2025-12-02,Stelara,25980.0,Pending,N/A,High,Daniel,Hall,Medicaid,Kinney Drugs,Retail,Out-of-Network
+CLM00075,2025-10-12,Stelara,25980.0,Paid,N/A,High,Maria,Perez,Medicaid,Safeway Pharmacy,Retail,In-Network
+CLM00101,2025-12-09,Stelara,25980.0,Paid,N/A,High,Laura,Hernandez,Medicare Advantage,Safeway Pharmacy,Retail,In-Network
+CLM00135,2025-06-25,Stelara,25980.0,Reversed,N/A,High,Eric,Wright,Medicare Part D,Publix Pharmacy,Retail,Out-of-Network
+CLM00215,2025-08-01,Stelara,25980.0,Paid,N/A,High,Frank,Martinez,Medicare Part D,Rite Aid,Retail,In-Network
+CLM00365,2025-09-16,Stelara,25980.0,Paid,N/A,High,David,Williams,Medicaid,Safeway Pharmacy,Retail,In-Network
+CLM00389,2025-09-26,Stelara,25980.0,Denied,Prior Auth Required,High,Patricia,Nelson,Medicaid,Safeway Pharmacy,Retail,In-Network

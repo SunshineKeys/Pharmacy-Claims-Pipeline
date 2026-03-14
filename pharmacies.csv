@@ -1,0 +1,21 @@
+pharmacy_id,pharmacy_name,pharmacy_type,npi,city,state,network_status
+RX001,Walgreens,Retail,5083595988,Evansville,IN,In-Network
+RX002,CVS Pharmacy,Retail,6047405755,Indianapolis,IN,Out-of-Network
+RX003,Rite Aid,Retail,8792122716,Philadelphia,PA,In-Network
+RX004,Walmart Pharmacy,Mail Order,7048809022,Tucson,AZ,In-Network
+RX005,Kroger Pharmacy,Specialty,6711463258,Houston,TX,Out-of-Network
+RX006,Costco Pharmacy,Retail,9354542654,Lansing,MI,In-Network
+RX007,Sam's Club Pharmacy,Retail,6645808194,Seattle,WA,In-Network
+RX008,Publix Pharmacy,Retail,9594878379,Dallas,TX,Out-of-Network
+RX009,HEB Pharmacy,Retail,8543865915,Richmond,VA,Out-of-Network
+RX010,Meijer Pharmacy,Retail,6532043071,Oklahoma City,OK,Out-of-Network
+RX011,Target Pharmacy,Retail,5975196341,Houston,TX,In-Network
+RX012,Safeway Pharmacy,Retail,1400330495,Memphis,TN,In-Network
+RX013,Albertsons Pharmacy,Retail,5956268238,Seattle,WA,In-Network
+RX014,Hy-Vee Pharmacy,Retail,6469318275,Springfield,MA,Out-of-Network
+RX015,Winn-Dixie Pharmacy,Retail,5916199809,Phoenix,AZ,In-Network
+RX016,Good Neighbor Pharmacy,Independent,5594799319,Springfield,MO,Out-of-Network
+RX017,Health Mart,Independent,5305985001,Augusta,GA,In-Network
+RX018,Medicine Shoppe,Independent,5933179746,Evansville,IN,Out-of-Network
+RX019,Kinney Drugs,Retail,7628981661,Raleigh,NC,Out-of-Network
+RX020,Harmons Pharmacy,Independent,2644847276,Atlanta,GA,Out-of-Network
