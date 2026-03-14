@@ -95,7 +95,7 @@ Claims are assigned a risk flag based on formulary tier and cost:
 
 ```bash
 # Clone the repo
-git clone https://github.com/SunshineKeys/healthcare-claims-pipeline
+git clone https://github.com/SunshineKeys/Pharmacy-Claims-Pipeline
 
 # Install dependencies
 pip install pandas
